@@ -61,6 +61,10 @@ a.tag:focus-visible{outline:3px solid var(--tan);outline-offset:2px}
 .go{font-size:14px;font-weight:700;color:var(--tan);white-space:nowrap}
 .tag.soon{opacity:.72}
 .tag.soon .go{color:var(--sub);font-weight:500}
+.tweets{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:44em}
+.tweets li{background:var(--card);border:1.5px solid var(--line);border-radius:6px 20px 20px 20px;padding:12px 18px}
+.tweets time{display:block;font-size:13px;color:var(--tan);font-weight:700}
+.tweets p{margin:2px 0 0;font-size:16px;overflow-wrap:anywhere;white-space:pre-line}
 .items{display:grid;grid-template-columns:repeat(auto-fill,minmax(18em,1fr));gap:18px;list-style:none;margin:0;padding:0}
 .item{border-top:3px solid var(--tan);padding-top:12px}
 .cat{display:inline-block;font:700 13px/1.6 "Zen Maru Gothic",sans-serif;color:var(--tan);margin-bottom:2px}
@@ -135,10 +139,23 @@ footer p{margin:0 0 .6em}
       <ul class="tags">
         <!-- ★ここを書き換える：URLが決まったら、<div class="tag soon"> を <a class="tag" href="URL" target="_blank" rel="noopener"> に変え、「準備中」を「ひらく」に。閉じタグも </div> → </a> -->
         <li><div class="tag soon"><div class="mark" style="background:#111">X</div><div><strong>X</strong><span>つぶの日常と、noteのお知らせ</span></div><span class="go">準備中</span></div></li>
-        <li><a class="tag" href="https://www.threads.com/@shouchuutsube" target="_blank" rel="noopener"><div class="mark" style="background:#3b3b3b">@</div><div><strong>Threads｜つぶパパ</strong><span>@shouchuutsube</span></div><span class="go">ひらく</span></a></li>
+        <li><a class="tag" href="#tsubuyaki"><div class="mark" style="background:var(--tan)">つ</div><div><strong>つぶやき</strong><span>このページだけの、ひとことメモ</span></div><span class="go">読む</span></a></li>
         <li><div class="tag soon"><div class="mark" style="background:#2cb696">n</div><div><strong>note</strong><span>つぶとの暮らしで気づいたこと</span></div><span class="go">準備中</span></div></li>
         <li><div class="tag soon"><div class="mark" style="background:#bf0000">R</div><div><strong>楽天ROOM</strong><span>使っているもの・気になるもの</span></div><span class="go">準備中</span></div></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="band" id="tsubuyaki" aria-labelledby="tsubuyaki-h" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="tsubuyaki-h">つぶやき</h2>
+      <p class="lead">つぶとの毎日の、ひとことメモ。新しいものが上です。</p>
+      <ol class="tweets">
+        <!-- ★つぶやきの追加場所：新しいものを、この行のすぐ下に1件ずつ足す。
+             形：<li><time datetime="YYYY-MM-DD">YYYY年M月D日</time><p>本文</p></li>
+             本文に < > & を書くときは &lt; &gt; &amp; にする。 -->
+        <li><time datetime="2026-12-02">2026年12月2日</time><p>ホームページをはじめました。つぶのことを、ここにも少しずつ書いていきます。</p></li>
+      </ol>
     </div>
   </section>
 
