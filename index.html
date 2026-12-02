@@ -30,22 +30,22 @@
    COLOUR 生成り #f6f3ee、ベージュ #efe7dd、こげ茶の文字、ボタンはココア #7a6553
    TYPE Noto Sans JP（太字の見出し＋本文）
    LAYOUT パソコン：左に文、右に写真。スマホ：写真→文→入口 */
-:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#1c1916);--paper:light-dark(#fffdf9,#25211d);--beige:light-dark(#efe7dd,#2e2823);--pill:light-dark(#eee5da,#3a322b);--ink:light-dark(#2f2a25,#f1ebe4);--sub:light-dark(#6e655c,#bdb2a6);--line:light-dark(#e2d9cd,#3d352e);--cocoa:light-dark(#7a6553,#c9ae95);--onCocoa:light-dark(#ffffff,#1c1916)}
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#1c1916);--paper:light-dark(#fffdf9,#25211d);--beige:light-dark(#efe7dd,#2e2823);--pill:light-dark(#eee5da,#3a322b);--ink:light-dark(#2f2a25,#f1ebe4);--sub:light-dark(#6e655c,#bdb2a6);--line:light-dark(#e2d9cd,#3d352e);--cocoa:light-dark(#7a6553,#c9ae95);--onCocoa:light-dark(#ffffff,#1c1916);--choco:light-dark(#4a3427,#241912);--onChoco:#f6efe6}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+body{background:linear-gradient(180deg,var(--choco) 0,color-mix(in oklab,var(--choco) 55%,var(--bg)) 300px,var(--bg) 760px) top/100% 760px no-repeat,var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto}
 .band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-header.top{background:var(--paper);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header.top{color:var(--onChoco);border-bottom:1px solid rgb(255 255 255/.14);padding-top:env(safe-area-inset-top,0px)}
 header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;min-height:64px}
 .logo{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.02em}
-nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--sub)}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:color-mix(in oklab,var(--onChoco) 78%,transparent)}
 nav a{text-decoration:none;padding:8px 0}
-nav a:hover{color:var(--ink)}
+nav a:hover{color:var(--onChoco)}
 .hero{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--beige);border-radius:10px;overflow:hidden}
 .hero .text{padding:clamp(28px,5vw,56px)}
 .eyebrow{font-size:12px;letter-spacing:.14em;color:var(--sub);margin:0 0 14px}
@@ -58,9 +58,9 @@ a.chip:hover{border-color:var(--cocoa)}
 .chip.soon small{font-size:12px}
 .hero .photo{position:relative;min-height:300px;background:#2a221c}
 .hero .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
-.pr{margin:16px auto 0;font-size:13px;color:var(--sub)}
+.pr{margin:16px 0 0;font-size:13px;color:var(--sub);background:var(--paper);border-radius:6px;padding:6px 12px;width:fit-content;max-width:100%}
 .pr b{background:var(--cocoa);color:var(--onCocoa);border-radius:3px;padding:1px 7px;margin-right:6px;font-size:12px}
-section{padding-top:clamp(36px,5vw,56px)}
+section{padding-top:clamp(44px,6vw,72px)}
 h2{font-size:clamp(21px,2.6vw,24px);margin:0;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .sublead{font-size:14px;color:var(--sub);margin:12px 0 20px}
 .tweets{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:44em}
@@ -70,14 +70,14 @@ h2{font-size:clamp(21px,2.6vw,24px);margin:0;padding-bottom:12px;border-bottom:1
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .filters button{font:inherit;font-size:13px;min-height:38px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--cocoa);border-color:var(--cocoa);color:var(--onCocoa)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5em,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10em),1fr));gap:12px;list-style:none;margin:0;padding:0}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
-.card .thumb{height:96px;display:grid;place-items:center;background:linear-gradient(135deg,var(--beige),var(--bg));font-size:30px;color:var(--cocoa)}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.tag{align-self:flex-start;font-size:11px;background:var(--pill);border-radius:999px;padding:1px 10px;color:var(--sub)}
-.card h3{font-size:16px;line-height:1.5;margin:0}
-.card p{margin:0;font-size:14px;color:var(--sub)}
-.shop{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px}
+.card .thumb{height:72px;display:grid;place-items:center;background:linear-gradient(135deg,var(--beige),var(--bg));font-size:22px;color:var(--cocoa)}
+.card .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.tag{align-self:flex-start;font-size:10.5px;background:var(--pill);border-radius:999px;padding:1px 10px;color:var(--sub)}
+.card h3{font-size:13.5px;line-height:1.5;margin:0}
+.card p{margin:0;font-size:12.5px;line-height:1.6;color:var(--sub)}
+.shop{margin-top:auto;padding-top:4px;display:flex;flex-wrap:wrap;gap:0 12px;font-size:12.5px}
 .shop a{text-underline-offset:3px}
 .shop a:hover{color:var(--cocoa)}
 .about p{margin:16px 0 0;max-width:52em}
