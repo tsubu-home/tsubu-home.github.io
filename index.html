@@ -87,6 +87,16 @@ h2::before{content:"";width:22px;height:22px;flex:none;background:var(--cocoa);-
 .mascot.yawn .m-mouth{opacity:0}
 .mascot.twitch .m-ear.l{animation:twitch .5s}
 @keyframes twitch{30%{transform:rotate(-14deg)}60%{transform:rotate(4deg)}}
+/* オープニング：つぶが ぽよんと出てきて、あくびして、ページへ（初回だけ・押すと飛ばせる） */
+.intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;align-content:center;gap:18px;background:radial-gradient(circle at 50% 45%,#fffaf3,#eadccb 75%);color:#4a3427;cursor:pointer;transition:transform .8s cubic-bezier(.7,0,.3,1),opacity .8s}
+.intro .mascot-big{width:min(62vw,300px);animation:pop 1s cubic-bezier(.3,1.6,.5,1) both}
+.intro .mascot-big svg{display:block;width:100%;height:auto;overflow:visible}
+.intro p{margin:0;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:clamp(20px,4.5vw,30px);letter-spacing:.08em;opacity:0;animation:rise .7s .7s ease-out forwards}
+.intro small{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom,0px));font-size:12px;opacity:.6}
+.intro.out{transform:translateY(-100%);opacity:.4}
+@keyframes pop{0%{transform:scale(0) rotate(-12deg)}60%{transform:scale(1.12) rotate(4deg)}100%{transform:scale(1) rotate(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.intro .yawn .m-head{transform:rotate(-4deg) translateY(-3px)}.intro .yawn .m-yawn{transform:scale(1)}.intro .yawn .m-eye{animation:none;transform:scaleY(.08);transition:transform .3s}.intro .yawn .m-mouth{opacity:0}
 @media(prefers-reduced-motion:reduce){.m-eye,.m-tail{animation:none}.m-head,.m-yawn{transition:none}}
 @media(max-width:520px){.mascot{width:110px;bottom:-4px}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
@@ -153,8 +163,8 @@ footer{margin-top:clamp(40px,6vw,64px);border-top:1px solid var(--line);padding-
             <path d="M170.0 96.0Q173.4 98.0 169.1 99.4Q172.1 102.1 166.6 102.8Q167.1 105.4 162.4 106.0Q163.8 110.0 156.6 108.9Q155.0 111.8 149.5 111.6Q148.5 116.2 141.1 113.8Q138.1 117.3 131.8 115.6Q128.2 119.7 121.6 116.9Q117.3 121.4 111.0 117.7Q105.7 120.6 100.0 118.0Q94.1 122.7 89.0 117.7Q83.1 119.7 78.4 116.9Q71.4 120.6 68.2 115.6Q61.9 117.3 58.9 113.8Q52.1 115.6 50.5 111.6Q43.7 112.9 43.4 108.9Q38.0 108.9 37.6 106.0Q30.9 106.3 33.4 102.8Q29.7 101.7 30.9 99.4Q25.5 98.1 30.0 96.0Q27.3 94.0 30.9 92.6Q28.2 90.0 33.4 89.2Q31.7 86.1 37.6 86.0Q38.0 83.1 43.4 83.1Q43.2 78.6 50.5 80.4Q53.0 77.5 58.9 78.2Q61.0 73.2 68.2 76.4Q72.1 73.0 78.4 75.1Q82.8 70.9 89.0 74.3Q94.2 70.2 100.0 74.0Q105.7 71.3 111.0 74.3Q117.4 70.0 121.6 75.1Q127.7 73.5 131.8 76.4Q139.1 73.2 141.1 78.2Q147.3 77.1 149.5 80.4Q156.2 79.2 156.6 83.1Q163.0 82.5 162.4 86.0Q167.3 86.5 166.6 89.2Q172.6 89.8 169.1 92.6Q172.1 94.1 170.0 96.0Z" fill="#241e1a"/>
             <path d="M72.0 101.0Q69.8 99.4 72.7 98.3Q71.0 96.1 74.8 95.8Q74.8 93.7 78.1 93.5Q77.9 90.2 82.5 91.6Q84.3 89.5 87.9 90.2Q89.7 86.8 93.8 89.3Q96.6 87.1 100.0 89.0Q103.4 86.6 106.2 89.3Q110.1 87.1 112.1 90.2Q115.8 89.3 117.5 91.6Q122.1 90.2 121.9 93.5Q125.0 93.8 125.2 95.8Q129.4 96.0 127.3 98.3Q129.8 99.4 128.0 101.0Z" fill="#efe7dc"/>
             <g class="m-head">
-              <g class="m-ear l"><path d="M58 54 54 4 94 34Z" fill="#241e1a"/><path d="M70 48C64 34 58 20 54 -8C60 4 64 12 67 20C67 10 68 2 72 -4C73 10 76 24 82 42C80 46 76 48 70 48Z" fill="#fbf8f3"/></g>
-              <g class="m-ear r"><path d="M142 54 146 4 106 34Z" fill="#241e1a"/><path d="M130 48C136 34 142 20 146 -8C140 4 136 12 133 20C133 10 132 2 128 -4C127 10 124 24 118 42C120 46 124 48 130 48Z" fill="#fbf8f3"/></g>
+              <g class="m-ear l"><path d="M58 54 54 4 94 34Z" fill="#241e1a"/><path d="M70 48C64 34 58 20 54 -8C60 4 64 12 67 20C67 10 68 2 72 -4C73 10 76 24 82 42C80 46 76 48 70 48Z" fill="#fbf8f3" stroke="#c9bcad" stroke-width="1.2" stroke-linejoin="round"/></g>
+              <g class="m-ear r"><path d="M142 54 146 4 106 34Z" fill="#241e1a"/><path d="M130 48C136 34 142 20 146 -8C140 4 136 12 133 20C133 10 132 2 128 -4C127 10 124 24 118 42C120 46 124 48 130 48Z" fill="#fbf8f3" stroke="#c9bcad" stroke-width="1.2" stroke-linejoin="round"/></g>
               <path d="M148.0 64.0Q152.1 67.2 147.5 69.8Q151.6 73.7 146.1 75.6Q147.8 79.4 143.7 81.0Q147.1 86.3 140.4 86.2Q140.6 90.2 136.3 90.8Q137.7 96.8 131.4 95.0Q130.9 99.6 126.0 98.5Q125.1 103.7 119.9 101.3Q118.4 106.9 113.5 103.3Q110.9 107.1 106.8 104.6Q103.8 110.5 100.0 105.0Q96.4 107.6 93.2 104.6Q88.6 109.4 86.5 103.3Q82.0 105.6 80.1 101.3Q74.9 103.8 74.0 98.5Q68.4 100.6 68.6 95.0Q63.8 95.2 63.7 90.8Q57.1 91.9 59.6 86.2Q55.5 85.0 56.3 81.0Q49.9 80.2 53.9 75.6Q49.8 73.4 52.5 69.8Q47.7 67.2 52.0 64.0Q47.5 60.7 52.5 58.2Q50.0 54.6 53.9 52.4Q49.8 47.7 56.3 47.0Q55.5 43.0 59.6 41.8Q57.2 36.1 63.7 37.2Q63.7 32.7 68.6 33.0Q68.5 27.6 74.0 29.5Q74.8 24.0 80.1 26.7Q82.1 22.5 86.5 24.7Q88.6 18.5 93.2 23.4Q96.4 20.4 100.0 23.0Q103.8 17.6 106.8 23.4Q110.9 20.8 113.5 24.7Q118.4 21.3 119.9 26.7Q125.1 24.1 126.0 29.5Q130.8 28.5 131.4 33.0Q137.8 31.1 136.3 37.2Q140.6 37.8 140.4 41.8Q147.0 41.7 143.7 47.0Q148.0 48.6 146.1 52.4Q151.4 54.3 147.5 58.2Q152.3 60.8 148.0 64.0Z" fill="#241e1a"/>
               <path d="M73.0 86.0Q74.8 89.5 71.1 91.3Q70.5 95.5 66.1 94.6Q63.0 96.8 59.9 94.6Q55.2 95.9 54.9 91.3Q52.0 89.3 53.0 86.0Q50.6 82.3 54.9 80.7Q55.9 77.1 59.9 77.4Q63.0 74.6 66.1 77.4Q70.5 76.5 71.1 80.7Q74.2 82.7 73.0 86.0Z" fill="#d9d1c7"/><path d="M147.0 86.0Q148.8 89.5 145.1 91.3Q144.5 95.5 140.1 94.6Q137.0 96.8 133.9 94.6Q129.2 95.9 128.9 91.3Q126.0 89.3 127.0 86.0Q124.6 82.3 128.9 80.7Q129.9 77.1 133.9 77.4Q137.0 74.6 140.1 77.4Q144.5 76.5 145.1 80.7Q148.2 82.7 147.0 86.0Z" fill="#d9d1c7"/>
               <ellipse cx="85" cy="49" rx="5.5" ry="3.6" fill="#d39a63"/><ellipse cx="115" cy="49" rx="5.5" ry="3.6" fill="#d39a63"/>
@@ -246,6 +256,23 @@ footer{margin-top:clamp(40px,6vw,64px);border-top:1px solid var(--line);padding-
     if(!still){
       const loop=()=>{setTimeout(()=>{Math.random()<.6?yawn():twitch();loop()},7000+Math.random()*7000)};
       loop();
+    }
+  }
+  // オープニング（初めて開いたときだけ。動きを減らす設定の人には出さない）
+  if(m){
+    let seen=false;try{seen=sessionStorage.getItem('intro')==='1'}catch(e){}
+    if(!seen&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+      try{sessionStorage.setItem('intro','1')}catch(e){}
+      const o=document.createElement('div');o.className='intro';o.setAttribute('aria-hidden','true');
+      o.innerHTML='<div class="mascot-big">'+m.innerHTML+'</div><p>豆っ子つぶとの暮らしノート</p><small>タップでスキップ</small>';
+      document.body.append(o);document.documentElement.style.overflow='hidden';
+      const big=o.querySelector('.mascot-big');
+      const t1=setTimeout(()=>big.classList.add('yawn'),1300);
+      let done=false;
+      const end=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);o.classList.add('out');document.documentElement.style.overflow='';setTimeout(()=>o.remove(),850)};
+      const t2=setTimeout(end,3000);
+      o.addEventListener('click',end);
+      addEventListener('keydown',end,{once:true});
     }
   }
 }
