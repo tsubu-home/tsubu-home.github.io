@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>豆っ子つぶとの暮らしノート</title>
+<meta name="description" content="豆っ子つぶとの暮らし、使ってよかったもの、日々の小さな発見。note・X・楽天ROOMへの入口と、紹介しているもののまとめ。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta property="og:title" content="豆っ子つぶとの暮らしノート">
+<meta property="og:description" content="好きなものと、日々の小さな発見。">
+<meta property="og:image" content="https://tsubu-home.github.io/img/tsubu-hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<!--
+  ============================================================
+  豆っ子つぶとの暮らしノート（1ページ）
+  デザイン：チャッピーとの試作 v3.3（オーナー承認済みの方向性）を引き継ぎ
+  作成：Claude（2026-12-02）
+  ------------------------------------------------------------
+  書き換える場所には「★」の印があります。くわしくは README.md。
+  価格はこのページに載せません（オーナー方針）。
+  ============================================================
+-->
+<style>
+/* VOICE everyday、暖かみのある雑誌風（v3.3を引き継ぐ）
+   IDEA 暮らしのノート。生成りの紙に、写真と小さな見出し
+   PICTURE つぶの写真を大きく、生成りのカードの右半分に
+   COLOUR 生成り #f6f3ee、ベージュ #efe7dd、こげ茶の文字、ボタンはココア #7a6553
+   TYPE Noto Sans JP（太字の見出し＋本文）
+   LAYOUT パソコン：左に文、右に写真。スマホ：写真→文→入口 */
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#1c1916);--paper:light-dark(#fffdf9,#25211d);--beige:light-dark(#efe7dd,#2e2823);--pill:light-dark(#eee5da,#3a322b);--ink:light-dark(#2f2a25,#f1ebe4);--sub:light-dark(#6e655c,#bdb2a6);--line:light-dark(#e2d9cd,#3d352e);--cocoa:light-dark(#7a6553,#c9ae95);--onCocoa:light-dark(#ffffff,#1c1916);--choco:light-dark(#4a3427,#241912);--onChoco:#f6efe6}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--choco) 0,color-mix(in oklab,var(--choco) 55%,var(--bg)) 300px,var(--bg) 760px) top/100% 760px no-repeat,var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.top{color:var(--onChoco);border-bottom:1px solid rgb(255 255 255/.14);padding-top:env(safe-area-inset-top,0px)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;min-height:64px}
+.logo{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.02em}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:color-mix(in oklab,var(--onChoco) 78%,transparent)}
+nav a{text-decoration:none;padding:8px 0}
+nav a:hover{color:var(--onChoco)}
+.hero{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--beige);border-radius:10px;overflow:hidden}
+.hero .text{padding:clamp(28px,5vw,56px)}
+.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--sub);margin:0 0 14px}
+.hero h1{font-size:clamp(30px,4.4vw,44px);line-height:1.32;letter-spacing:-.01em;margin:0 0 20px}
+.hero p.lead{font-size:15px;color:var(--sub);margin:0 0 26px;max-width:26em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+a.chip:hover{border-color:var(--cocoa)}
+.chip.soon{font-weight:500;color:var(--sub)}
+.chip.soon small{font-size:12px}
+.hero .photo{position:relative;min-height:300px;background:#2a221c}
+.hero .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.pr{margin:16px 0 0;font-size:13px;color:var(--sub);background:var(--paper);border-radius:6px;padding:6px 12px;width:fit-content;max-width:100%}
+.pr b{background:var(--cocoa);color:var(--onCocoa);border-radius:3px;padding:1px 7px;margin-right:6px;font-size:12px}
+section{padding-top:clamp(44px,6vw,72px)}
+h2{font-size:clamp(21px,2.6vw,24px);margin:0;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sublead{font-size:14px;color:var(--sub);margin:12px 0 20px}
+.tweets{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:44em}
+.tweets li{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.tweets time{display:block;font-size:12px;color:var(--sub);letter-spacing:.04em}
+.tweets p{margin:2px 0 0;overflow-wrap:anywhere;white-space:pre-line}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.filters button{font:inherit;font-size:13px;min-height:38px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--cocoa);border-color:var(--cocoa);color:var(--onCocoa)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10em),1fr));gap:12px;list-style:none;margin:0;padding:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card .thumb{height:72px;display:grid;place-items:center;background:linear-gradient(135deg,var(--beige),var(--bg));font-size:22px;color:var(--cocoa)}
+.card .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.tag{align-self:flex-start;font-size:10.5px;background:var(--pill);border-radius:999px;padding:1px 10px;color:var(--sub)}
+.card h3{font-size:13.5px;line-height:1.5;margin:0}
+.card p{margin:0;font-size:12.5px;line-height:1.6;color:var(--sub)}
+.shop{margin-top:auto;padding-top:4px;display:flex;flex-wrap:wrap;gap:0 12px;font-size:12.5px}
+.shop a{text-underline-offset:3px}
+.shop a:hover{color:var(--cocoa)}
+.about p{margin:16px 0 0;max-width:52em}
+.notebox{margin-top:16px;background:var(--beige);border-left:3px solid var(--cocoa);padding:12px 16px;font-size:13px;color:var(--sub);max-width:52em}
+.notebox p{margin:0 0 4px}
+footer{margin-top:clamp(40px,6vw,64px);border-top:1px solid var(--line);padding-block:20px calc(28px + env(safe-area-inset-bottom,0px));font-size:12px;color:var(--sub)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .photo{order:-1;min-height:0;aspect-ratio:5/4}}
+</style>
+</head>
+<body>
+
+<header class="top band">
+  <div class="wrap">
+    <!-- ★サイト名 -->
+    <a class="logo" href="#">豆っ子つぶとの暮らしノート</a>
+    <nav aria-label="ページ内">
+      <a href="#tsubuyaki">つぶやき</a>
+      <a href="#items">紹介しているもの</a>
+      <a href="#about">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div class="hero">
+      <div class="text">
+        <p class="eyebrow">LIFE, THINGS &amp; LITTLE STORIES</p>
+        <h1>好きなものと、<br>日々の小さな発見。</h1>
+        <p class="lead">つぶとの暮らし、使ってよかったもの、料理や家電、AIへの挑戦、旅の記録まで。自分たちの目線で、少しずつ綴っていきます。</p>
+        <ul class="chips" aria-label="発信先">
+          <!-- ★発信先のURLはここで変える -->
+          <li><a class="chip" href="https://note.com/esd20081013" target="_blank" rel="noopener">note ↗</a></li>
+          <li><a class="chip" href="https://x.com/esd20081013" target="_blank" rel="noopener">X ↗</a></li>
+          <li><a class="chip" href="https://room.rakuten.co.jp/room_75b604032b/items" target="_blank" rel="noopener">楽天ROOM ↗</a></li>
+        </ul>
+      </div>
+      <div class="photo">
+        <img src="img/tsubu-hero.jpg" alt="床に伏せてこちらを見る、黒い毛に茶色の模様のつぶ" width="364" height="474">
+      </div>
+    </div>
+    <p class="pr"><b>PR</b>このページには広告（アフィリエイトリンク）が含まれます。</p>
+
+    <section id="tsubuyaki" aria-labelledby="tsubuyaki-h">
+      <h2 id="tsubuyaki-h">つぶやき</h2>
+      <p class="sublead">つぶとの毎日の、ひとことメモ。新しいものが上です。</p>
+      <ol class="tweets">
+        <!-- ★つぶやきの追加場所：新しいものを、この行のすぐ下に1件ずつ足す。
+             形：<li><time datetime="YYYY-MM-DD">YYYY年M月D日</time><p>本文</p></li>
+             本文に < > & を書くときは &lt; &gt; &amp; にする。 -->
+        <li><time datetime="2026-12-02">2026年12月2日</time><p>ホームページをはじめました。つぶのことを、ここにも少しずつ書いていきます。</p></li>
+      </ol>
+    </section>
+
+    <section id="items" aria-labelledby="items-h">
+      <h2 id="items-h">紹介しているもの</h2>
+      <p class="sublead"><a href="https://room.rakuten.co.jp/room_75b604032b/items" target="_blank" rel="noopener">楽天ROOM</a>に載せているものから選んでいます。価格はリンク先でご確認ください。</p>
+      <div class="filters" role="group" aria-label="ジャンルで絞り込む" hidden>
+        <button type="button" data-f="all" aria-pressed="true">すべて</button>
+        <button type="button" data-f="おさんぽ" aria-pressed="false">おさんぽ</button>
+        <button type="button" data-f="お手入れ" aria-pressed="false">お手入れ</button>
+        <button type="button" data-f="ごはん・おやつ" aria-pressed="false">ごはん・おやつ</button>
+      </div>
+      <ul class="cards">
+        <!-- ★1商品＝<li class="card" data-g="ジャンル">1つ。ジャンルは上のボタンの名前と同じにする。
+             楽天のURLはアフィリエイトリンクに差し替え、AmazonはURLの最後に &tag=（アソシエイトID）を足す -->
+        <li class="card" data-g="おさんぽ"><div class="thumb" aria-hidden="true">◎</div><div class="body"><span class="tag">おさんぽ</span><h3>LaLUCA ソフトハーネス</h3><p>小さな体に合わせやすい、やわらかい素材のハーネス。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/yokadoh-shop/c004/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=LaLUCA+%E3%82%BD%E3%83%95%E3%83%88%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></div></li>
+        <li class="card" data-g="おさんぽ"><div class="thumb" aria-hidden="true">◇</div><div class="body"><span class="tag">おさんぽ</span><h3>リッチェル Nウォーターノズル ボトル付</h3><p>おさんぽやおでかけ先での水分補給に。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/dog-kan/7256524/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%83%E3%83%81%E3%82%A7%E3%83%AB+%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%8E%E3%82%BA%E3%83%AB" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></div></li>
+        <li class="card" data-g="お手入れ"><div class="thumb" aria-hidden="true">✧</div><div class="body"><span class="tag">お手入れ</span><h3>犬健ラボ 肉球クリーム 50g</h3><p>乾燥しやすい冬の肉球に。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/processegg/ink03/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E7%8A%AC%E5%81%A5%E3%83%A9%E3%83%9C+%E8%82%89%E7%90%83%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></div></li>
+        <li class="card" data-g="お手入れ"><div class="thumb" aria-hidden="true">○</div><div class="body"><span class="tag">お手入れ</span><h3>ドッグハピネス はみがきプロ 45g</h3><p>歯みがきの習慣づくりに。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/pethappiness/doghappiness-pro/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%83%E3%82%B0%E3%83%8F%E3%83%94%E3%83%8D%E3%82%B9+%E3%81%AF%E3%81%BF%E3%81%8C%E3%81%8D%E3%83%97%E3%83%AD" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></div></li>
+        <li class="card" data-g="お手入れ"><div class="thumb" aria-hidden="true">≈</div><div class="body"><span class="tag">お手入れ</span><h3>カーメイト 超吸水ゼロタオル</h3><p>シャンプー後や雨の日の足ふきに。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/carmate/c431-433/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%88+%E8%B6%85%E5%90%B8%E6%B0%B4%E3%82%BC%E3%83%AD%E3%82%BF%E3%82%AA%E3%83%AB" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></div></li>
+        <li class="card" data-g="ごはん・おやつ"><div class="thumb" aria-hidden="true">♨</div><div class="body"><span class="tag">ごはん・おやつ</span><h3>牛皮デンタルガム S（ヤギミルク／チーズ）</h3><p>小型犬向けの小さいサイズ。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/one-life/compass1721697130/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E7%89%9B%E7%9A%AE+%E3%83%87%E3%83%B3%E3%82%BF%E3%83%AB%E3%82%AC%E3%83%A0+%E3%83%A4%E3%82%AE%E3%83%9F%E3%83%AB%E3%82%AF" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></div></li>
+      </ul>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-h">
+      <h2 id="about-h">このサイトについて</h2>
+      <p>気に入ったものだけでなく、使って気づいたことや合わなかった点も記録していく、個人のセレクトノートです。商品を紹介する場合は、販売元や楽天ROOMなどの詳細ページへ案内します。</p>
+      <div class="notebox">
+        <p>当サイトは、楽天アフィリエイトなどのアフィリエイトプログラムを利用しています。商品リンクから購入されると、運営者が紹介料を受け取ることがあります。</p>
+        <!-- ★Amazonアソシエイトに参加したら、次の1行のコメントを外す -->
+        <!-- <p>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p> -->
+        <p>写真に家の中が写るときは、ぼかすか別の画像にしています。</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">&copy; 2026 豆っ子つぶとの暮らしノート</div>
+</footer>
+
+<script>
+{
+  const box=document.querySelector('.filters');
+  const cards=[...document.querySelectorAll('.card')];
+  if(box){
+    box.hidden=false;
+    box.addEventListener('click',e=>{
+      const b=e.target.closest('button');if(!b)return;
+      box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+      const f=b.dataset.f;
+      cards.forEach(c=>{c.hidden=!(f==='all'||c.dataset.g===f)});
+    });
+  }
+}
+</script>
+</body>
+</html>
