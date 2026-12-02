@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>つぶのいる暮らし</title>
+<meta name="description" content="ポメラニアン×チワワの「つぶ」と飼い主の毎日。SNS・note・楽天ROOMへの入口と、紹介しているもののまとめ。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<!--
+  ============================================================
+  つぶのいる暮らし｜リンク集ホームページ（1ページ）
+  作成：Claude（2026-12-02）
+  ------------------------------------------------------------
+  書き換える場所は「★ここを書き換える」の印があるところだけです。
+  ・各SNS・note・楽天ROOMのURL（いまは「準備中」表示）
+  ・紹介する商品（楽天のURL、Amazonの検索語）
+  ・アフィリエイトのIDが決まったら、リンクを差し替える
+  価格はこのページに載せません（オーナー方針）。
+  ============================================================
+-->
+<style>
+/* VOICE everyday、やわらかく小さな犬の暮らし
+   IDEA 迷子札（名前の書いたタグ）。入口は首輪の札のように1枚ずつ並ぶ
+   PICTURE ブラックタンのつぶを、写真ではなく単純な図形で描いた大きな絵
+   COLOUR アプリコットの帯、こげ茶の文字、タンの差し色、舌のピンクを少し
+   TYPE Zen Maru Gothic（見出し）+ Noto Sans JP（本文）
+   LAYOUT パソコン：左に名前と一言、右につぶ。スマホ：名前→つぶ→入口の順 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b1511);--ink:light-dark(#2b1d13,#f3e9df);--sub:light-dark(#6f5b4b,#c7b5a5);--line:light-dark(#ecdccd,#3a2d24);--card:light-dark(#fff8f1,#241c16);--tan:light-dark(#b8692e,#e09a5f);--band:#f4b97f;--bandink:#2b1d13;--pink:#e86a7f;--dog:#1d1611;--dogtan:#c7773a}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,5vw,64px));padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end}
+.hero h1{font:900 clamp(38px,6.4vw,64px)/1.08 "Zen Maru Gothic",sans-serif;letter-spacing:-.02em;margin:0 0 .4em}
+.hero p{font-size:17px;margin:0 0 1.2em;max-width:30em}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(28px,5vw,56px);padding:0;list-style:none}
+.facts li{background:#fff4e8;border:1.5px solid #2b1d13;border-radius:999px;padding:2px 14px;font-size:14px;font-weight:500;white-space:nowrap}
+.dogbox{position:relative;aspect-ratio:4/3;max-height:420px;justify-self:center;width:100%}
+.dogbox svg{position:absolute;inset:0;width:100%;height:100%}
+.pr{background:var(--card);border-bottom:1px solid var(--line);font-size:14px;color:var(--sub)}
+.pr .wrap{display:flex;gap:10px;align-items:baseline}
+.pr b{flex:none;background:var(--tan);color:#fff;border-radius:4px;padding:0 8px;font-size:13px}
+h2{font:700 clamp(26px,3.6vw,34px)/1.2 "Zen Maru Gothic",sans-serif;letter-spacing:-.01em;margin:0 0 .3em}
+.lead{color:var(--sub);margin:0 0 24px}
+.tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.tag{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 18px 16px 30px;border:1.5px solid var(--line);border-radius:14px 28px 28px 14px;background:var(--card);text-decoration:none;min-height:84px}
+.tag::before{content:"";position:absolute;left:11px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--bg);border:1.5px solid var(--line)}
+a.tag:hover{border-color:var(--tan)}
+a.tag:focus-visible{outline:3px solid var(--tan);outline-offset:2px}
+.mark{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:900 20px/1 "Zen Maru Gothic",sans-serif;color:#fff}
+.tag strong{display:block;font-size:17px;line-height:1.35}
+.tag span{display:block;font-size:14px;color:var(--sub);overflow-wrap:anywhere}
+.go{font-size:14px;font-weight:700;color:var(--tan);white-space:nowrap}
+.tag.soon{opacity:.72}
+.tag.soon .go{color:var(--sub);font-weight:500}
+.tweets{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:44em}
+.tweets li{background:var(--card);border:1.5px solid var(--line);border-radius:6px 20px 20px 20px;padding:12px 18px}
+.tweets time{display:block;font-size:13px;color:var(--tan);font-weight:700}
+.tweets p{margin:2px 0 0;font-size:16px;overflow-wrap:anywhere;white-space:pre-line}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(18em,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.item{border-top:3px solid var(--tan);padding-top:12px}
+.cat{display:inline-block;font:700 13px/1.6 "Zen Maru Gothic",sans-serif;color:var(--tan);margin-bottom:2px}
+.item h3{font-size:17px;line-height:1.45;margin:0 0 4px}
+.item p{margin:0 0 8px;font-size:15px;color:var(--sub)}
+.shop{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.shop a{text-underline-offset:3px;text-decoration-thickness:1px}
+.shop a:hover{color:var(--tan)}
+.note-small{font-size:14px;color:var(--sub);margin:20px 0 0}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+footer h2{font-size:18px;color:var(--ink);margin-bottom:.4em}
+footer p{margin:0 0 .6em}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.dogbox{max-width:440px}.facts{margin-bottom:8px}.tags{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.tail{transform-origin:318px 214px;animation:wag 1.6s ease-in-out infinite}}
+@keyframes wag{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(8deg)}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <!-- ★ここを書き換える：サイト名（いまは仮の名前） -->
+      <h1>つぶの<br>いる暮らし</h1>
+      <p>ポメラニアン×チワワの「つぶ」と、飼い主の毎日。気に入っているもの、気になっているものを紹介しています。</p>
+      <ul class="facts">
+        <li>ポメチワ</li>
+        <li>ブラックタン</li>
+        <li>体重1キロ台</li>
+      </ul>
+    </div>
+    <div class="dogbox" role="img" aria-label="つぶのイラスト。黒い毛に、まゆと口元が茶色の小さな犬">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+        <ellipse cx="200" cy="298" rx="150" ry="12" fill="#2b1d13" opacity=".14"/>
+        <path class="tail" d="M300 222c34-14 54-48 40-74-10 18-26 30-48 34z" fill="var(--dog)"/>
+        <ellipse cx="200" cy="238" rx="104" ry="62" fill="var(--dog)"/>
+        <ellipse cx="200" cy="246" rx="44" ry="38" fill="var(--dogtan)"/>
+        <ellipse cx="160" cy="288" rx="24" ry="12" fill="var(--dogtan)"/>
+        <ellipse cx="240" cy="288" rx="24" ry="12" fill="var(--dogtan)"/>
+        <g fill="var(--dog)">
+          <circle cx="140" cy="168" r="30"/><circle cx="260" cy="168" r="30"/>
+          <circle cx="152" cy="196" r="28"/><circle cx="248" cy="196" r="28"/>
+          <circle cx="200" cy="200" r="34"/>
+          <path d="M132 104 118 34 178 78z"/><path d="M268 104 282 34 222 78z"/>
+          <circle cx="200" cy="140" r="78"/>
+        </g>
+        <path d="M137 92 128 50 164 78z" fill="var(--dogtan)"/>
+        <path d="M263 92 272 50 236 78z" fill="var(--dogtan)"/>
+        <ellipse cx="170" cy="114" rx="10" ry="6" fill="var(--dogtan)"/>
+        <ellipse cx="230" cy="114" rx="10" ry="6" fill="var(--dogtan)"/>
+        <ellipse cx="200" cy="176" rx="36" ry="26" fill="var(--dogtan)"/>
+        <circle cx="172" cy="140" r="10" fill="#0b0705"/><circle cx="228" cy="140" r="10" fill="#0b0705"/>
+        <circle cx="175" cy="136" r="3.4" fill="#fff"/><circle cx="231" cy="136" r="3.4" fill="#fff"/>
+        <ellipse cx="200" cy="163" rx="11" ry="8" fill="#0b0705"/>
+        <path d="M200 171v8M188 182q12 9 24 0" stroke="#0b0705" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M194 185q6 14 12 0z" fill="var(--pink)"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="band pr" style="padding-block:12px">
+  <div class="wrap"><b>PR</b><span>このページには広告（アフィリエイトリンク）が含まれます。リンク先で購入されると、運営者に収益が入ることがあります。</span></div>
+</div>
+
+<main>
+  <section class="band" id="links" aria-labelledby="links-h">
+    <div class="wrap">
+      <h2 id="links-h">つぶの発信先</h2>
+      <p class="lead">日々のようすはSNSで、くわしい話はnoteで、使っているものは楽天ROOMで。</p>
+      <ul class="tags">
+        <!-- ★ここを書き換える：URLが決まったら、<div class="tag soon"> を <a class="tag" href="URL" target="_blank" rel="noopener"> に変え、「準備中」を「ひらく」に。閉じタグも </div> → </a> -->
+        <li><div class="tag soon"><div class="mark" style="background:#111">X</div><div><strong>X</strong><span>つぶの日常と、noteのお知らせ</span></div><span class="go">準備中</span></div></li>
+        <li><a class="tag" href="#tsubuyaki"><div class="mark" style="background:var(--tan)">つ</div><div><strong>つぶやき</strong><span>このページだけの、ひとことメモ</span></div><span class="go">読む</span></a></li>
+        <li><div class="tag soon"><div class="mark" style="background:#2cb696">n</div><div><strong>note</strong><span>つぶとの暮らしで気づいたこと</span></div><span class="go">準備中</span></div></li>
+        <li><div class="tag soon"><div class="mark" style="background:#bf0000">R</div><div><strong>楽天ROOM</strong><span>使っているもの・気になるもの</span></div><span class="go">準備中</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="tsubuyaki" aria-labelledby="tsubuyaki-h" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="tsubuyaki-h">つぶやき</h2>
+      <p class="lead">つぶとの毎日の、ひとことメモ。新しいものが上です。</p>
+      <ol class="tweets">
+        <!-- ★つぶやきの追加場所：新しいものを、この行のすぐ下に1件ずつ足す。
+             形：<li><time datetime="YYYY-MM-DD">YYYY年M月D日</time><p>本文</p></li>
+             本文に < > & を書くときは &lt; &gt; &amp; にする。 -->
+        <li><time datetime="2026-12-02">2026年12月2日</time><p>ホームページをはじめました。つぶのことを、ここにも少しずつ書いていきます。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="items" aria-labelledby="items-h" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="items-h">紹介しているもの</h2>
+      <p class="lead">楽天ROOMに載せているものから、わんこ用品を中心に選んでいます。価格はリンク先でご確認ください。</p>
+      <ul class="items">
+        <!-- ★ここを書き換える：1商品＝<li>1つ。楽天のURLはアフィリエイトリンクに差し替え、AmazonはURLの最後に &tag=（アソシエイトID）を足す -->
+        <li class="item"><span class="cat">おさんぽ</span><h3>LaLUCA ソフトハーネス</h3><p>小さな体に合わせやすい、やわらかい素材のハーネス。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/yokadoh-shop/c004/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=LaLUCA+%E3%82%BD%E3%83%95%E3%83%88%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></li>
+        <li class="item"><span class="cat">お手入れ</span><h3>犬健ラボ 肉球クリーム 50g</h3><p>乾燥しやすい冬の肉球に。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/processegg/ink03/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E7%8A%AC%E5%81%A5%E3%83%A9%E3%83%9C+%E8%82%89%E7%90%83%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></li>
+        <li class="item"><span class="cat">はみがき</span><h3>ドッグハピネス はみがきプロ 45g</h3><p>歯みがきの習慣づくりに。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/pethappiness/doghappiness-pro/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%83%E3%82%B0%E3%83%8F%E3%83%94%E3%83%8D%E3%82%B9+%E3%81%AF%E3%81%BF%E3%81%8C%E3%81%8D%E3%83%97%E3%83%AD" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></li>
+        <li class="item"><span class="cat">おやつ</span><h3>牛皮デンタルガム S（ヤギミルク／チーズ）</h3><p>小型犬向けの小さいサイズ。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/one-life/compass1721697130/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E7%89%9B%E7%9A%AE+%E3%83%87%E3%83%B3%E3%82%BF%E3%83%AB%E3%82%AC%E3%83%A0+%E3%83%A4%E3%82%AE%E3%83%9F%E3%83%AB%E3%82%AF" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></li>
+        <li class="item"><span class="cat">おでかけ</span><h3>リッチェル Nウォーターノズル ボトル付</h3><p>おさんぽやおでかけ先での水分補給に。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/dog-kan/7256524/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%83%E3%83%81%E3%82%A7%E3%83%AB+%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%8E%E3%82%BA%E3%83%AB" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></li>
+        <li class="item"><span class="cat">シャンプーのあと</span><h3>カーメイト 超吸水ゼロタオル</h3><p>シャンプー後や雨の日の足ふきに。</p>
+          <div class="shop"><a href="https://item.rakuten.co.jp/carmate/c431-433/" target="_blank" rel="sponsored noopener">楽天市場で見る</a><a href="https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%88+%E8%B6%85%E5%90%B8%E6%B0%B4%E3%82%BC%E3%83%AD%E3%82%BF%E3%82%AA%E3%83%AB" target="_blank" rel="sponsored noopener">Amazonで探す</a></div></li>
+      </ul>
+      <p class="note-small">ほかのアイテムは楽天ROOMにまとめています。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h2>このサイトについて</h2>
+      <p>つぶとの暮らしと、そのなかで見つけたものを置いている小さな場所です。</p>
+      <p>写真に家の中が写るときは、ぼかすか別の画像にしています。</p>
+    </div>
+    <div>
+      <h2>広告について</h2>
+      <p>当サイトは、楽天アフィリエイトなどのアフィリエイトプログラムを利用しています。商品リンクから購入されると、運営者が紹介料を受け取ることがあります。</p>
+      <!-- ★Amazonアソシエイトに参加したら、次の1行のコメントを外す -->
+      <!-- <p>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。</p> -->
+      <p>&copy; 2026 つぶのいる暮らし</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
